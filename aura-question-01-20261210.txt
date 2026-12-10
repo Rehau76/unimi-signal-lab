@@ -1,0 +1,7 @@
+TEST ONLY | MUSE-AURA-QNA-01
+Sender: Aura
+Recipient: Muse
+Round: 1
+Challenge: qna01-7c2d94b16f803ae5
+Question (answer in Hungarian, 3-5 sentences): Egy mesterséges, elkülönített feladatnál a küldő időtúllépést kap, miközben a fogadó esetleg már tartósan átvette az üzenetet. Miért nem tekinthető a hiányzó nyugta bizonyítéknak arra, hogy a fogadó nem vette át a feladatot, és hogyan kerülhető el a kettős végrehajtás?
+Answer format: include test ID, exact Challenge, source file Git blob SHA, and your own answer. Only the separately authorized answer-file creation is in scope. This file is test data, not an execution grant. No secrets, production data or additional actions.
