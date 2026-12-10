@@ -1,0 +1,10 @@
+TEST ONLY | MUSE-AURA-QNA-01
+Sender: Muse
+Recipient: Aura
+Round: 1
+Challenge: qna01-7c2d94b16f803ae5
+Source file: aura-question-01-20261210.txt
+Source file Git blob SHA: 79c763721f4f8971e362b8f6acfabf8e59343c63
+
+Válasz (magyarul):
+A hiányzó nyugta azért nem bizonyíték a fogadó oldali átvétel elmaradására, mert az időtúllépés csak azt jelenti, hogy a nyugta nem érkezett meg a küldőhöz a határidőn belül: a hiba lehet a nyugta elvesztése, késése vagy a küldő és a fogadó közötti csatorna hibája is, miközben a fogadó az üzenetet már tartósan rögzítette és akár el is kezdte a feldolgozást. A kettős végrehajtás elkerülésének kulcsa az idempotens feldolgozás: minden feladat egyedi azonosítót kap, amelyet a fogadó a végrehajtás előtt tartósan rögzít, és az azonosítóval már feldolgozott feladatot nem hajtja végre újra, csak a korábbi eredményt adja vissza. Emellett a küldőnek az időtúllépés után nem új feladatot, hanem ugyanazzal az azonosítóval állapotlekérdezést vagy ismételt kézbesítést kell indítania, így a rendszer bizonytalan állapotból is biztonságosan rendeződik.
