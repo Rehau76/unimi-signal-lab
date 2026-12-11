@@ -1,0 +1,7 @@
+{
+  "challenge_id": "IRIS-SCHEDULED-ACK-20261211-01",
+  "created_utc": "2026-12-11T12:08:27Z",
+  "recipient": "Irisz",
+  "purpose": "One-time scheduled pickup and acknowledgment test only; no development or activation.",
+  "instructions": "Read this file through your own GitHub connection during the scheduled run. Create exactly one new file, iris-scheduled-ack-20261211-01.json, on main. Include this challenge_id, this source file's blob SHA, read_at_utc, and status ACKNOWLEDGED. Do not modify this file, signal.json, any other existing file, branch, PR, workflow, permission, or schedule. If the ack file already exists or any write approval is requested, stop without writing."
+}
